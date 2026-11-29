@@ -1,0 +1,725 @@
+<?xml version="1.0"?>
+<Ontology xmlns="http://www.w3.org/2002/07/owl#"
+     xml:base="https://example.org/kdrama-ontology"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     ontologyIRI="https://example.org/kdrama-ontology">
+    <Prefix name="" IRI="http://www.semanticweb.org/hasnaputri/ontologies/2026/10/untitled-ontology-11/"/>
+    <Prefix name="owl" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="rdf" IRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
+    <Prefix name="xml" IRI="http://www.w3.org/XML/1998/namespace"/>
+    <Prefix name="xsd" IRI="http://www.w3.org/2001/XMLSchema#"/>
+    <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#"/>
+    <Prefix name="kdrama-ontology" IRI="https://example.org/kdrama-ontology#"/>
+    <Annotation>
+        <AnnotationProperty IRI="#Lisence"/>
+        <Literal>https://creativecommons.org/licenses/by/4.0/</Literal>
+    </Annotation>
+    <Declaration>
+        <Class abbreviatedIRI=":Actor"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":AiringDay"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":Classification"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":ContentRating"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":CreativeWork"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":Director"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":DistributionService"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":Drama"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":Genre"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":Metric"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":OriginalNetwork"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":Person"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":PopularityMetric"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":Screenwriter"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":StreamingPlatform"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":Tag"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":TemporalConcept"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":UserRating"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty abbreviatedIRI=":actsIn"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty abbreviatedIRI=":airingDayOf"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty abbreviatedIRI=":availableOn"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty abbreviatedIRI=":collaboratesWith"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty abbreviatedIRI=":contentRatingOf"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty abbreviatedIRI=":directedBy"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty abbreviatedIRI=":directs"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty abbreviatedIRI=":distributes"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty abbreviatedIRI=":genreOf"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty abbreviatedIRI=":hasActor"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty abbreviatedIRI=":hasAiringDay"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty abbreviatedIRI=":hasContentRating"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty abbreviatedIRI=":hasGenre"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty abbreviatedIRI=":hasPopularityMetric"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty abbreviatedIRI=":hasTag"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty abbreviatedIRI=":hasUserRating"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty abbreviatedIRI=":metricOfDrama"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty abbreviatedIRI=":ratesDrama"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty abbreviatedIRI=":tagOf"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty abbreviatedIRI=":workedWith"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty abbreviatedIRI=":worksWith"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty abbreviatedIRI=":writes"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty abbreviatedIRI=":writtenBy"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#distributedThrough"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasClasssfication"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasMetric"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasTemporalAspect"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#involves"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasAiredPeriod"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasDuration"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasEpisodeCount"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasName"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasPopularityRank"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasRank"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasReleaseYear"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasScore"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasSourceURL"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasSynopsis"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasTitle"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasWatcherCount"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty IRI="#Lisence"/>
+    </Declaration>
+    <SubClassOf>
+        <Class abbreviatedIRI=":Actor"/>
+        <Class abbreviatedIRI=":Person"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":AiringDay"/>
+        <Class abbreviatedIRI=":TemporalConcept"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":ContentRating"/>
+        <Class abbreviatedIRI=":Classification"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":Director"/>
+        <Class abbreviatedIRI=":Person"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":Drama"/>
+        <Class abbreviatedIRI=":CreativeWork"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":Genre"/>
+        <Class abbreviatedIRI=":Classification"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":OriginalNetwork"/>
+        <Class abbreviatedIRI=":DistributionService"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":Screenwriter"/>
+        <Class abbreviatedIRI=":Person"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":StreamingPlatform"/>
+        <Class abbreviatedIRI=":DistributionService"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":Tag"/>
+        <Class abbreviatedIRI=":Classification"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":UserRating"/>
+        <Class abbreviatedIRI=":Metric"/>
+    </SubClassOf>
+    <DisjointClasses>
+        <Class abbreviatedIRI=":Classification"/>
+        <Class abbreviatedIRI=":Person"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class abbreviatedIRI=":CreativeWork"/>
+        <Class abbreviatedIRI=":Person"/>
+    </DisjointClasses>
+    <SubObjectPropertyOf>
+        <ObjectProperty abbreviatedIRI=":actsIn"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty abbreviatedIRI=":airingDayOf"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty abbreviatedIRI=":availableOn"/>
+        <ObjectProperty IRI="#distributedThrough"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty abbreviatedIRI=":collaboratesWith"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty abbreviatedIRI=":contentRatingOf"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty abbreviatedIRI=":directedBy"/>
+        <ObjectProperty IRI="#involves"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty abbreviatedIRI=":directs"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty abbreviatedIRI=":distributes"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty abbreviatedIRI=":hasActor"/>
+        <ObjectProperty IRI="#involves"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty abbreviatedIRI=":hasAiringDay"/>
+        <ObjectProperty IRI="#hasTemporalAspect"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty abbreviatedIRI=":hasContentRating"/>
+        <ObjectProperty IRI="#hasClasssfication"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty abbreviatedIRI=":hasGenre"/>
+        <ObjectProperty IRI="#hasClasssfication"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty abbreviatedIRI=":hasPopularityMetric"/>
+        <ObjectProperty IRI="#hasMetric"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty abbreviatedIRI=":hasTag"/>
+        <ObjectProperty IRI="#hasClasssfication"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty abbreviatedIRI=":hasUserRating"/>
+        <ObjectProperty IRI="#hasMetric"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty abbreviatedIRI=":metricOfDrama"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty abbreviatedIRI=":ratesDrama"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty abbreviatedIRI=":tagOf"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty abbreviatedIRI=":writes"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty abbreviatedIRI=":writtenBy"/>
+        <ObjectProperty IRI="#involves"/>
+    </SubObjectPropertyOf>
+    <InverseObjectProperties>
+        <ObjectProperty abbreviatedIRI=":actsIn"/>
+        <ObjectProperty abbreviatedIRI=":hasActor"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty abbreviatedIRI=":airingDayOf"/>
+        <ObjectProperty abbreviatedIRI=":hasAiringDay"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty abbreviatedIRI=":availableOn"/>
+        <ObjectProperty abbreviatedIRI=":distributes"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty abbreviatedIRI=":contentRatingOf"/>
+        <ObjectProperty abbreviatedIRI=":hasContentRating"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty abbreviatedIRI=":directedBy"/>
+        <ObjectProperty abbreviatedIRI=":directs"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty abbreviatedIRI=":genreOf"/>
+        <ObjectProperty abbreviatedIRI=":hasGenre"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty abbreviatedIRI=":hasPopularityMetric"/>
+        <ObjectProperty abbreviatedIRI=":metricOfDrama"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty abbreviatedIRI=":hasTag"/>
+        <ObjectProperty abbreviatedIRI=":tagOf"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty abbreviatedIRI=":hasUserRating"/>
+        <ObjectProperty abbreviatedIRI=":ratesDrama"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty abbreviatedIRI=":writes"/>
+        <ObjectProperty abbreviatedIRI=":writtenBy"/>
+    </InverseObjectProperties>
+    <SymmetricObjectProperty>
+        <ObjectProperty abbreviatedIRI=":collaboratesWith"/>
+    </SymmetricObjectProperty>
+    <ObjectPropertyDomain>
+        <ObjectProperty abbreviatedIRI=":actsIn"/>
+        <Class abbreviatedIRI=":Actor"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty abbreviatedIRI=":airingDayOf"/>
+        <Class abbreviatedIRI=":AiringDay"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty abbreviatedIRI=":availableOn"/>
+        <Class abbreviatedIRI=":Drama"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty abbreviatedIRI=":collaboratesWith"/>
+        <Class abbreviatedIRI=":Actor"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty abbreviatedIRI=":contentRatingOf"/>
+        <Class abbreviatedIRI=":ContentRating"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty abbreviatedIRI=":directedBy"/>
+        <Class abbreviatedIRI=":Drama"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty abbreviatedIRI=":directs"/>
+        <Class abbreviatedIRI=":Director"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty abbreviatedIRI=":distributes"/>
+        <Class abbreviatedIRI=":StreamingPlatform"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty abbreviatedIRI=":genreOf"/>
+        <Class abbreviatedIRI=":Genre"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty abbreviatedIRI=":hasActor"/>
+        <Class abbreviatedIRI=":Drama"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty abbreviatedIRI=":hasAiringDay"/>
+        <Class abbreviatedIRI=":Drama"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty abbreviatedIRI=":hasContentRating"/>
+        <Class abbreviatedIRI=":Drama"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty abbreviatedIRI=":hasGenre"/>
+        <Class abbreviatedIRI=":Drama"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty abbreviatedIRI=":hasPopularityMetric"/>
+        <Class abbreviatedIRI=":Drama"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty abbreviatedIRI=":hasTag"/>
+        <Class abbreviatedIRI=":Drama"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty abbreviatedIRI=":hasUserRating"/>
+        <Class abbreviatedIRI=":Drama"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty abbreviatedIRI=":metricOfDrama"/>
+        <Class abbreviatedIRI=":PopularityMetric"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty abbreviatedIRI=":ratesDrama"/>
+        <Class abbreviatedIRI=":UserRating"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty abbreviatedIRI=":tagOf"/>
+        <Class abbreviatedIRI=":Tag"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty abbreviatedIRI=":writes"/>
+        <Class abbreviatedIRI=":Screenwriter"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty abbreviatedIRI=":writtenBy"/>
+        <Class abbreviatedIRI=":Drama"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#distributedThrough"/>
+        <Class abbreviatedIRI=":CreativeWork"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasClasssfication"/>
+        <Class abbreviatedIRI=":CreativeWork"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasMetric"/>
+        <Class abbreviatedIRI=":CreativeWork"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasTemporalAspect"/>
+        <Class abbreviatedIRI=":CreativeWork"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#involves"/>
+        <Class abbreviatedIRI=":CreativeWork"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty abbreviatedIRI=":actsIn"/>
+        <Class abbreviatedIRI=":Drama"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty abbreviatedIRI=":airingDayOf"/>
+        <Class abbreviatedIRI=":Drama"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty abbreviatedIRI=":availableOn"/>
+        <Class abbreviatedIRI=":StreamingPlatform"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty abbreviatedIRI=":collaboratesWith"/>
+        <Class abbreviatedIRI=":Actor"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty abbreviatedIRI=":contentRatingOf"/>
+        <Class abbreviatedIRI=":Drama"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty abbreviatedIRI=":directedBy"/>
+        <Class abbreviatedIRI=":Director"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty abbreviatedIRI=":directs"/>
+        <Class abbreviatedIRI=":Drama"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty abbreviatedIRI=":distributes"/>
+        <Class abbreviatedIRI=":Drama"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty abbreviatedIRI=":genreOf"/>
+        <Class abbreviatedIRI=":Drama"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty abbreviatedIRI=":hasActor"/>
+        <Class abbreviatedIRI=":Actor"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty abbreviatedIRI=":hasAiringDay"/>
+        <Class abbreviatedIRI=":AiringDay"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty abbreviatedIRI=":hasContentRating"/>
+        <Class abbreviatedIRI=":ContentRating"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty abbreviatedIRI=":hasGenre"/>
+        <Class abbreviatedIRI=":Genre"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty abbreviatedIRI=":hasPopularityMetric"/>
+        <Class abbreviatedIRI=":PopularityMetric"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty abbreviatedIRI=":hasTag"/>
+        <Class abbreviatedIRI=":Tag"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty abbreviatedIRI=":hasUserRating"/>
+        <Class abbreviatedIRI=":UserRating"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty abbreviatedIRI=":metricOfDrama"/>
+        <Class abbreviatedIRI=":Drama"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty abbreviatedIRI=":ratesDrama"/>
+        <Class abbreviatedIRI=":Drama"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty abbreviatedIRI=":tagOf"/>
+        <Class abbreviatedIRI=":Drama"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty abbreviatedIRI=":writes"/>
+        <Class abbreviatedIRI=":Drama"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty abbreviatedIRI=":writtenBy"/>
+        <Class abbreviatedIRI=":Screenwriter"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#distributedThrough"/>
+        <Class abbreviatedIRI=":DistributionService"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasClasssfication"/>
+        <Class abbreviatedIRI=":Classification"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasMetric"/>
+        <Class abbreviatedIRI=":Metric"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasTemporalAspect"/>
+        <Class abbreviatedIRI=":TemporalConcept"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#involves"/>
+        <Class abbreviatedIRI=":Person"/>
+    </ObjectPropertyRange>
+    <SubDataPropertyOf>
+        <DataProperty IRI="#hasName"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <FunctionalDataProperty>
+        <DataProperty IRI="#hasAiredPeriod"/>
+    </FunctionalDataProperty>
+    <FunctionalDataProperty>
+        <DataProperty IRI="#hasDuration"/>
+    </FunctionalDataProperty>
+    <FunctionalDataProperty>
+        <DataProperty IRI="#hasEpisodeCount"/>
+    </FunctionalDataProperty>
+    <FunctionalDataProperty>
+        <DataProperty IRI="#hasPopularityRank"/>
+    </FunctionalDataProperty>
+    <FunctionalDataProperty>
+        <DataProperty IRI="#hasRank"/>
+    </FunctionalDataProperty>
+    <FunctionalDataProperty>
+        <DataProperty IRI="#hasReleaseYear"/>
+    </FunctionalDataProperty>
+    <FunctionalDataProperty>
+        <DataProperty IRI="#hasScore"/>
+    </FunctionalDataProperty>
+    <FunctionalDataProperty>
+        <DataProperty IRI="#hasSourceURL"/>
+    </FunctionalDataProperty>
+    <FunctionalDataProperty>
+        <DataProperty IRI="#hasTitle"/>
+    </FunctionalDataProperty>
+    <FunctionalDataProperty>
+        <DataProperty IRI="#hasWatcherCount"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasAiredPeriod"/>
+        <Class abbreviatedIRI=":Drama"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasDuration"/>
+        <Class abbreviatedIRI=":Drama"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasEpisodeCount"/>
+        <Class abbreviatedIRI=":Drama"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasName"/>
+        <Class abbreviatedIRI="owl:Thing"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasPopularityRank"/>
+        <Class abbreviatedIRI=":Drama"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasRank"/>
+        <Class abbreviatedIRI=":Drama"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasReleaseYear"/>
+        <Class abbreviatedIRI=":Drama"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasScore"/>
+        <Class abbreviatedIRI=":Drama"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasSourceURL"/>
+        <Class abbreviatedIRI=":Drama"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasSynopsis"/>
+        <Class abbreviatedIRI=":Drama"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasTitle"/>
+        <Class abbreviatedIRI=":Drama"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasWatcherCount"/>
+        <Class abbreviatedIRI=":Drama"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasAiredPeriod"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasDuration"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasEpisodeCount"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasName"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasPopularityRank"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasRank"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasReleaseYear"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasScore"/>
+        <Datatype abbreviatedIRI="xsd:decimal"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasSourceURL"/>
+        <Datatype abbreviatedIRI="xsd:anyURI"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasSynopsis"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasTitle"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasWatcherCount"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="owl:deprecated"/>
+        <AbbreviatedIRI>:workedWith</AbbreviatedIRI>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="owl:deprecated"/>
+        <AbbreviatedIRI>:worksWith</AbbreviatedIRI>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+    </AnnotationAssertion>
+</Ontology>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+

@@ -1,0 +1,40 @@
+
+@prefix : <http://www.semanticweb.org/hasnaputri/ontologies/2026/10/untitled-ontology-11/> .
+@prefix k: <https://example.org/kdrama-ontology#> .
+@prefix rml: <http://semweb.mmlab.be/ns/rml#> .
+@prefix rr: <http://www.w3.org/ns/r2rml#> .
+@prefix ql: <http://semweb.mmlab.be/ns/ql#> .
+
+<https://example.org/mapping/OriginalNetworkMapping>
+    a rr:TriplesMap ;
+    rml:logicalSource [
+        rml:source "data/original_networks.csv" ;
+        rml:referenceFormulation ql:CSV
+    ] ;
+    rr:subjectMap [
+        rml:reference "Network_URI" ;
+        rr:termType rr:IRI ;
+        rr:class :OriginalNetwork
+    ] ;
+    rr:predicateObjectMap [
+        rr:predicate k:hasName ;
+        rr:objectMap [ rml:reference "Network_Name" ]
+    ] .
+
+<https://example.org/mapping/DramaNetworkMapping>
+    a rr:TriplesMap ;
+    rml:logicalSource [
+        rml:source "data/drama_networks.csv" ;
+        rml:referenceFormulation ql:CSV
+    ] ;
+    rr:subjectMap [
+        rml:reference "Network_URI" ;
+        rr:termType rr:IRI
+    ] ;
+    rr:predicateObjectMap [
+        rr:predicate :broadcasts  ;
+        rr:objectMap [
+            rml:reference "Drama_URL" ;
+            rr:termType rr:IRI
+        ]
+    ] .

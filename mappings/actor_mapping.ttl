@@ -1,0 +1,50 @@
+
+@prefix : <http://www.semanticweb.org/hasnaputri/ontologies/2026/10/untitled-ontology-11/> .
+@prefix k: <https://example.org/kdrama-ontology#> .
+
+@prefix rml: <http://semweb.mmlab.be/ns/rml#> .
+@prefix rr: <http://www.w3.org/ns/r2rml#> .
+@prefix ql: <http://semweb.mmlab.be/ns/ql#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://example.org/mapping/ActorMapping>
+    a rr:TriplesMap ;
+
+    rml:logicalSource [
+        rml:source "data/actors.csv" ;
+        rml:referenceFormulation ql:CSV
+    ] ;
+
+    rr:subjectMap [
+        rml:reference "Actor_URI" ;
+        rr:termType rr:IRI ;
+        rr:class :Actor
+    ] ;
+
+    rr:predicateObjectMap [
+        rr:predicate k:hasName ;
+        rr:objectMap [
+            rml:reference "Actor_Name"
+        ]
+    ] .
+
+<https://example.org/mapping/DramaActorMapping>
+    a rr:TriplesMap ;
+
+    rml:logicalSource [
+        rml:source "data/drama_actors.csv" ;
+        rml:referenceFormulation ql:CSV
+    ] ;
+
+    rr:subjectMap [
+        rml:reference "Drama_URL" ;
+        rr:termType rr:IRI
+    ] ;
+
+    rr:predicateObjectMap [
+        rr:predicate :hasActor ;
+        rr:objectMap [
+            rml:reference "Actor_URI" ;
+            rr:termType rr:IRI
+        ]
+    ] .

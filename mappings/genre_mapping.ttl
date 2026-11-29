@@ -1,0 +1,40 @@
+
+@prefix : <http://www.semanticweb.org/hasnaputri/ontologies/2026/10/untitled-ontology-11/> .
+@prefix k: <https://example.org/kdrama-ontology#> .
+@prefix rml: <http://semweb.mmlab.be/ns/rml#> .
+@prefix rr: <http://www.w3.org/ns/r2rml#> .
+@prefix ql: <http://semweb.mmlab.be/ns/ql#> .
+
+<https://example.org/mapping/GenreMapping>
+    a rr:TriplesMap ;
+    rml:logicalSource [
+        rml:source "data/genres.csv" ;
+        rml:referenceFormulation ql:CSV
+    ] ;
+    rr:subjectMap [
+        rml:reference "Genre_URI" ;
+        rr:termType rr:IRI ;
+        rr:class :Genre
+    ] ;
+    rr:predicateObjectMap [
+        rr:predicate k:hasName ;
+        rr:objectMap [ rml:reference "Genre_Name" ]
+    ] .
+
+<https://example.org/mapping/DramaGenreMapping>
+    a rr:TriplesMap ;
+    rml:logicalSource [
+        rml:source "data/drama_genres.csv" ;
+        rml:referenceFormulation ql:CSV
+    ] ;
+    rr:subjectMap [
+        rml:reference "Drama_URL" ;
+        rr:termType rr:IRI
+    ] ;
+    rr:predicateObjectMap [
+        rr:predicate :hasGenre ;
+        rr:objectMap [
+            rml:reference "Genre_URI" ;
+            rr:termType rr:IRI
+        ]
+    ] .

@@ -1,0 +1,404 @@
+@prefix : <http://www.semanticweb.org/hasnaputri/ontologies/2026/10/untitled-ontology-11/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix kdrama-ontology: <https://example.org/kdrama-ontology#> .
+@base <http://www.semanticweb.org/hasnaputri/ontologies/2026/10/untitled-ontology-11/> .
+
+<https://example.org/kdrama-ontology> rdf:type owl:Ontology ;
+                                       kdrama-ontology:Lisence "https://creativecommons.org/licenses/by/4.0/" .
+
+#################################################################
+#    Annotation properties
+#################################################################
+
+###  https://example.org/kdrama-ontology#Lisence
+kdrama-ontology:Lisence rdf:type owl:AnnotationProperty .
+
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  http://www.semanticweb.org/hasnaputri/ontologies/2026/10/untitled-ontology-11/actsIn
+:actsIn rdf:type owl:ObjectProperty ;
+        rdfs:subPropertyOf owl:topObjectProperty ;
+        owl:inverseOf :hasActor ;
+        rdfs:domain :Actor ;
+        rdfs:range :Drama .
+
+
+###  http://www.semanticweb.org/hasnaputri/ontologies/2026/10/untitled-ontology-11/airingDayOf
+:airingDayOf rdf:type owl:ObjectProperty ;
+             rdfs:subPropertyOf owl:topObjectProperty ;
+             owl:inverseOf :hasAiringDay ;
+             rdfs:domain :AiringDay ;
+             rdfs:range :Drama .
+
+
+###  http://www.semanticweb.org/hasnaputri/ontologies/2026/10/untitled-ontology-11/availableOn
+:availableOn rdf:type owl:ObjectProperty ;
+             rdfs:subPropertyOf kdrama-ontology:distributedThrough ;
+             owl:inverseOf :distributes ;
+             rdfs:domain :Drama ;
+             rdfs:range :StreamingPlatform .
+
+
+###  http://www.semanticweb.org/hasnaputri/ontologies/2026/10/untitled-ontology-11/collaboratesWith
+:collaboratesWith rdf:type owl:ObjectProperty ;
+                  rdfs:subPropertyOf owl:topObjectProperty ;
+                  rdf:type owl:SymmetricProperty ;
+                  rdfs:domain :Actor ;
+                  rdfs:range :Actor .
+
+
+###  http://www.semanticweb.org/hasnaputri/ontologies/2026/10/untitled-ontology-11/contentRatingOf
+:contentRatingOf rdf:type owl:ObjectProperty ;
+                 rdfs:subPropertyOf owl:topObjectProperty ;
+                 owl:inverseOf :hasContentRating ;
+                 rdfs:domain :ContentRating ;
+                 rdfs:range :Drama .
+
+
+###  http://www.semanticweb.org/hasnaputri/ontologies/2026/10/untitled-ontology-11/directedBy
+:directedBy rdf:type owl:ObjectProperty ;
+            rdfs:subPropertyOf kdrama-ontology:involves ;
+            owl:inverseOf :directs ;
+            rdfs:domain :Drama ;
+            rdfs:range :Director .
+
+
+###  http://www.semanticweb.org/hasnaputri/ontologies/2026/10/untitled-ontology-11/directs
+:directs rdf:type owl:ObjectProperty ;
+         rdfs:subPropertyOf owl:topObjectProperty ;
+         rdfs:domain :Director ;
+         rdfs:range :Drama .
+
+
+###  http://www.semanticweb.org/hasnaputri/ontologies/2026/10/untitled-ontology-11/distributes
+:distributes rdf:type owl:ObjectProperty ;
+             rdfs:subPropertyOf owl:topObjectProperty ;
+             rdfs:domain :StreamingPlatform ;
+             rdfs:range :Drama .
+
+
+###  http://www.semanticweb.org/hasnaputri/ontologies/2026/10/untitled-ontology-11/genreOf
+:genreOf rdf:type owl:ObjectProperty ;
+         owl:inverseOf :hasGenre ;
+         rdfs:domain :Genre ;
+         rdfs:range :Drama .
+
+
+###  http://www.semanticweb.org/hasnaputri/ontologies/2026/10/untitled-ontology-11/hasActor
+:hasActor rdf:type owl:ObjectProperty ;
+          rdfs:subPropertyOf kdrama-ontology:involves ;
+          rdfs:domain :Drama ;
+          rdfs:range :Actor .
+
+
+###  http://www.semanticweb.org/hasnaputri/ontologies/2026/10/untitled-ontology-11/hasAiringDay
+:hasAiringDay rdf:type owl:ObjectProperty ;
+              rdfs:subPropertyOf kdrama-ontology:hasTemporalAspect ;
+              rdfs:domain :Drama ;
+              rdfs:range :AiringDay .
+
+
+###  http://www.semanticweb.org/hasnaputri/ontologies/2026/10/untitled-ontology-11/hasContentRating
+:hasContentRating rdf:type owl:ObjectProperty ;
+                  rdfs:subPropertyOf kdrama-ontology:hasClasssfication ;
+                  rdfs:domain :Drama ;
+                  rdfs:range :ContentRating .
+
+
+###  http://www.semanticweb.org/hasnaputri/ontologies/2026/10/untitled-ontology-11/hasGenre
+:hasGenre rdf:type owl:ObjectProperty ;
+          rdfs:subPropertyOf kdrama-ontology:hasClasssfication ;
+          rdfs:domain :Drama ;
+          rdfs:range :Genre .
+
+
+###  http://www.semanticweb.org/hasnaputri/ontologies/2026/10/untitled-ontology-11/hasPopularityMetric
+:hasPopularityMetric rdf:type owl:ObjectProperty ;
+                     rdfs:subPropertyOf kdrama-ontology:hasMetric ;
+                     owl:inverseOf :metricOfDrama ;
+                     rdfs:domain :Drama ;
+                     rdfs:range :PopularityMetric .
+
+
+###  http://www.semanticweb.org/hasnaputri/ontologies/2026/10/untitled-ontology-11/hasTag
+:hasTag rdf:type owl:ObjectProperty ;
+        rdfs:subPropertyOf kdrama-ontology:hasClasssfication ;
+        owl:inverseOf :tagOf ;
+        rdfs:domain :Drama ;
+        rdfs:range :Tag .
+
+
+###  http://www.semanticweb.org/hasnaputri/ontologies/2026/10/untitled-ontology-11/hasUserRating
+:hasUserRating rdf:type owl:ObjectProperty ;
+               rdfs:subPropertyOf kdrama-ontology:hasMetric ;
+               owl:inverseOf :ratesDrama ;
+               rdfs:domain :Drama ;
+               rdfs:range :UserRating .
+
+
+###  http://www.semanticweb.org/hasnaputri/ontologies/2026/10/untitled-ontology-11/metricOfDrama
+:metricOfDrama rdf:type owl:ObjectProperty ;
+               rdfs:subPropertyOf owl:topObjectProperty ;
+               rdfs:domain :PopularityMetric ;
+               rdfs:range :Drama .
+
+
+###  http://www.semanticweb.org/hasnaputri/ontologies/2026/10/untitled-ontology-11/ratesDrama
+:ratesDrama rdf:type owl:ObjectProperty ;
+            rdfs:subPropertyOf owl:topObjectProperty ;
+            rdfs:domain :UserRating ;
+            rdfs:range :Drama .
+
+
+###  http://www.semanticweb.org/hasnaputri/ontologies/2026/10/untitled-ontology-11/tagOf
+:tagOf rdf:type owl:ObjectProperty ;
+       rdfs:subPropertyOf owl:topObjectProperty ;
+       rdfs:domain :Tag ;
+       rdfs:range :Drama .
+
+
+###  http://www.semanticweb.org/hasnaputri/ontologies/2026/10/untitled-ontology-11/workedWith
+:workedWith rdf:type owl:ObjectProperty ;
+            owl:deprecated "true"^^xsd:boolean .
+
+
+###  http://www.semanticweb.org/hasnaputri/ontologies/2026/10/untitled-ontology-11/worksWith
+:worksWith rdf:type owl:ObjectProperty ;
+           owl:deprecated "true"^^xsd:boolean .
+
+
+###  http://www.semanticweb.org/hasnaputri/ontologies/2026/10/untitled-ontology-11/writes
+:writes rdf:type owl:ObjectProperty ;
+        rdfs:subPropertyOf owl:topObjectProperty ;
+        owl:inverseOf :writtenBy ;
+        rdfs:domain :Screenwriter ;
+        rdfs:range :Drama .
+
+
+###  http://www.semanticweb.org/hasnaputri/ontologies/2026/10/untitled-ontology-11/writtenBy
+:writtenBy rdf:type owl:ObjectProperty ;
+           rdfs:subPropertyOf kdrama-ontology:involves ;
+           rdfs:domain :Drama ;
+           rdfs:range :Screenwriter .
+
+
+###  https://example.org/kdrama-ontology#broadcasts
+kdrama-ontology:broadcasts rdf:type owl:ObjectProperty ;
+                           rdfs:domain :OriginalNetwork ;
+                           rdfs:range :Drama .
+
+
+###  https://example.org/kdrama-ontology#distributedThrough
+kdrama-ontology:distributedThrough rdf:type owl:ObjectProperty ;
+                                   rdfs:domain :CreativeWork ;
+                                   rdfs:range :DistributionService .
+
+
+###  https://example.org/kdrama-ontology#hasClasssfication
+kdrama-ontology:hasClasssfication rdf:type owl:ObjectProperty ;
+                                  rdfs:domain :CreativeWork ;
+                                  rdfs:range :Classification .
+
+
+###  https://example.org/kdrama-ontology#hasMetric
+kdrama-ontology:hasMetric rdf:type owl:ObjectProperty ;
+                          rdfs:domain :CreativeWork ;
+                          rdfs:range :Metric .
+
+
+###  https://example.org/kdrama-ontology#hasTemporalAspect
+kdrama-ontology:hasTemporalAspect rdf:type owl:ObjectProperty ;
+                                  rdfs:domain :CreativeWork ;
+                                  rdfs:range :TemporalConcept .
+
+
+###  https://example.org/kdrama-ontology#involves
+kdrama-ontology:involves rdf:type owl:ObjectProperty ;
+                         rdfs:domain :CreativeWork ;
+                         rdfs:range :Person .
+
+
+#################################################################
+#    Data properties
+#################################################################
+
+###  https://example.org/kdrama-ontology#hasAiredPeriod
+kdrama-ontology:hasAiredPeriod rdf:type owl:DatatypeProperty ,
+                                        owl:FunctionalProperty ;
+                               rdfs:domain :Drama ;
+                               rdfs:range xsd:string .
+
+
+###  https://example.org/kdrama-ontology#hasDuration
+kdrama-ontology:hasDuration rdf:type owl:DatatypeProperty ,
+                                     owl:FunctionalProperty ;
+                            rdfs:domain :Drama ;
+                            rdfs:range xsd:string .
+
+
+###  https://example.org/kdrama-ontology#hasEpisodeCount
+kdrama-ontology:hasEpisodeCount rdf:type owl:DatatypeProperty ,
+                                         owl:FunctionalProperty ;
+                                rdfs:domain :Drama ;
+                                rdfs:range xsd:integer .
+
+
+###  https://example.org/kdrama-ontology#hasName
+kdrama-ontology:hasName rdf:type owl:DatatypeProperty ;
+                        rdfs:subPropertyOf owl:topDataProperty ;
+                        rdfs:domain owl:Thing ;
+                        rdfs:range xsd:string .
+
+
+###  https://example.org/kdrama-ontology#hasPopularityRank
+kdrama-ontology:hasPopularityRank rdf:type owl:DatatypeProperty ,
+                                           owl:FunctionalProperty ;
+                                  rdfs:domain :Drama ;
+                                  rdfs:range xsd:integer .
+
+
+###  https://example.org/kdrama-ontology#hasRank
+kdrama-ontology:hasRank rdf:type owl:DatatypeProperty ,
+                                 owl:FunctionalProperty ;
+                        rdfs:domain :Drama ;
+                        rdfs:range xsd:integer .
+
+
+###  https://example.org/kdrama-ontology#hasReleaseYear
+kdrama-ontology:hasReleaseYear rdf:type owl:DatatypeProperty ,
+                                        owl:FunctionalProperty ;
+                               rdfs:domain :Drama ;
+                               rdfs:range xsd:integer .
+
+
+###  https://example.org/kdrama-ontology#hasScore
+kdrama-ontology:hasScore rdf:type owl:DatatypeProperty ,
+                                  owl:FunctionalProperty ;
+                         rdfs:domain :Drama ;
+                         rdfs:range xsd:decimal .
+
+
+###  https://example.org/kdrama-ontology#hasSourceURL
+kdrama-ontology:hasSourceURL rdf:type owl:DatatypeProperty ,
+                                      owl:FunctionalProperty ;
+                             rdfs:domain :Drama ;
+                             rdfs:range xsd:anyURI .
+
+
+###  https://example.org/kdrama-ontology#hasSynopsis
+kdrama-ontology:hasSynopsis rdf:type owl:DatatypeProperty ;
+                            rdfs:domain :Drama ;
+                            rdfs:range xsd:string .
+
+
+###  https://example.org/kdrama-ontology#hasTitle
+kdrama-ontology:hasTitle rdf:type owl:DatatypeProperty ,
+                                  owl:FunctionalProperty ;
+                         rdfs:domain :Drama ;
+                         rdfs:range xsd:string .
+
+
+###  https://example.org/kdrama-ontology#hasWatcherCount
+kdrama-ontology:hasWatcherCount rdf:type owl:DatatypeProperty ,
+                                         owl:FunctionalProperty ;
+                                rdfs:domain :Drama ;
+                                rdfs:range xsd:integer .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://www.semanticweb.org/hasnaputri/ontologies/2026/10/untitled-ontology-11/Actor
+:Actor rdf:type owl:Class ;
+       rdfs:subClassOf :Person .
+
+
+###  http://www.semanticweb.org/hasnaputri/ontologies/2026/10/untitled-ontology-11/AiringDay
+:AiringDay rdf:type owl:Class ;
+           rdfs:subClassOf :TemporalConcept .
+
+
+###  http://www.semanticweb.org/hasnaputri/ontologies/2026/10/untitled-ontology-11/Classification
+:Classification rdf:type owl:Class ;
+                owl:disjointWith :Person .
+
+
+###  http://www.semanticweb.org/hasnaputri/ontologies/2026/10/untitled-ontology-11/ContentRating
+:ContentRating rdf:type owl:Class ;
+               rdfs:subClassOf :Classification .
+
+
+###  http://www.semanticweb.org/hasnaputri/ontologies/2026/10/untitled-ontology-11/CreativeWork
+:CreativeWork rdf:type owl:Class ;
+              owl:disjointWith :Person .
+
+
+###  http://www.semanticweb.org/hasnaputri/ontologies/2026/10/untitled-ontology-11/Director
+:Director rdf:type owl:Class ;
+          rdfs:subClassOf :Person .
+
+
+###  http://www.semanticweb.org/hasnaputri/ontologies/2026/10/untitled-ontology-11/DistributionService
+:DistributionService rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/hasnaputri/ontologies/2026/10/untitled-ontology-11/Drama
+:Drama rdf:type owl:Class ;
+       rdfs:subClassOf :CreativeWork .
+
+
+###  http://www.semanticweb.org/hasnaputri/ontologies/2026/10/untitled-ontology-11/Genre
+:Genre rdf:type owl:Class ;
+       rdfs:subClassOf :Classification .
+
+
+###  http://www.semanticweb.org/hasnaputri/ontologies/2026/10/untitled-ontology-11/Metric
+:Metric rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/hasnaputri/ontologies/2026/10/untitled-ontology-11/OriginalNetwork
+:OriginalNetwork rdf:type owl:Class ;
+                 rdfs:subClassOf :DistributionService .
+
+
+###  http://www.semanticweb.org/hasnaputri/ontologies/2026/10/untitled-ontology-11/Person
+:Person rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/hasnaputri/ontologies/2026/10/untitled-ontology-11/PopularityMetric
+:PopularityMetric rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/hasnaputri/ontologies/2026/10/untitled-ontology-11/Screenwriter
+:Screenwriter rdf:type owl:Class ;
+              rdfs:subClassOf :Person .
+
+
+###  http://www.semanticweb.org/hasnaputri/ontologies/2026/10/untitled-ontology-11/StreamingPlatform
+:StreamingPlatform rdf:type owl:Class ;
+                   rdfs:subClassOf :DistributionService .
+
+
+###  http://www.semanticweb.org/hasnaputri/ontologies/2026/10/untitled-ontology-11/Tag
+:Tag rdf:type owl:Class ;
+     rdfs:subClassOf :Classification .
+
+
+###  http://www.semanticweb.org/hasnaputri/ontologies/2026/10/untitled-ontology-11/TemporalConcept
+:TemporalConcept rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/hasnaputri/ontologies/2026/10/untitled-ontology-11/UserRating
+:UserRating rdf:type owl:Class ;
+            rdfs:subClassOf :Metric .
+
+
+###  Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi

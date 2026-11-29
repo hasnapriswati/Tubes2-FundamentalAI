@@ -1,0 +1,40 @@
+
+@prefix : <http://www.semanticweb.org/hasnaputri/ontologies/2026/10/untitled-ontology-11/> .
+@prefix k: <https://example.org/kdrama-ontology#> .
+@prefix rml: <http://semweb.mmlab.be/ns/rml#> .
+@prefix rr: <http://www.w3.org/ns/r2rml#> .
+@prefix ql: <http://semweb.mmlab.be/ns/ql#> .
+
+<https://example.org/mapping/ScreenwriterMapping>
+    a rr:TriplesMap ;
+    rml:logicalSource [
+        rml:source "data/screenwriters.csv" ;
+        rml:referenceFormulation ql:CSV
+    ] ;
+    rr:subjectMap [
+        rml:reference "Screenwriter_URI" ;
+        rr:termType rr:IRI ;
+        rr:class :Screenwriter
+    ] ;
+    rr:predicateObjectMap [
+        rr:predicate k:hasName ;
+        rr:objectMap [ rml:reference "Screenwriter_Name" ]
+    ] .
+
+<https://example.org/mapping/DramaScreenwriterMapping>
+    a rr:TriplesMap ;
+    rml:logicalSource [
+        rml:source "data/drama_screenwriters.csv" ;
+        rml:referenceFormulation ql:CSV
+    ] ;
+    rr:subjectMap [
+        rml:reference "Drama_URL" ;
+        rr:termType rr:IRI
+    ] ;
+    rr:predicateObjectMap [
+        rr:predicate :writtenBy ;
+        rr:objectMap [
+            rml:reference "Screenwriter_URI" ;
+            rr:termType rr:IRI
+        ]
+    ] .
